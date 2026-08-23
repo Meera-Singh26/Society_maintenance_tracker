@@ -2,9 +2,14 @@
 
 > A complete, production-ready full-stack apartment maintenance complaint lifecycle and society notice portal. Built with **FastAPI**, **Next.js 15 (App Router)**, **PostgreSQL / SQLite**, **TypeScript**, and **Tailwind CSS**.
 
+## Live Demo
+
+- **Frontend (Vercel):** [https://society-maintenance-tracker.vercel.app](https://society-maintenance-tracker.vercel.app)
+- **Backend API (Render):** [https://society-maintenance-backend-0e6u.onrender.com](https://society-maintenance-backend-0e6u.onrender.com)
+
 ---
 
-## 🌟 Features Overview
+##  Features Overview
 
 ### 1. Resident Portal
 - **Secure Authentication:** JWT-based registration and login with apartment flat number tracking.
@@ -22,7 +27,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology | Details |
 | :--- | :--- | :--- |
@@ -36,7 +41,7 @@
 
 ---
 
-## 🔑 Demo Login Credentials
+##  Demo Login Credentials
 
 The system includes a database seeder with ready-to-use accounts:
 
@@ -51,7 +56,7 @@ The system includes a database seeder with ready-to-use accounts:
 
 ---
 
-## 🚀 Quick Start & Local Setup
+##  Quick Start & Local Setup
 
 ### Prerequisites
 - Python 3.11+
@@ -119,7 +124,7 @@ docker-compose up --build
 
 ---
 
-## 🧪 Running Automated Tests
+##  Running Automated Tests
 
 The test suite validates authentication, role enforcement, status history recording, dynamic overdue detection, and email triggers:
 
@@ -130,7 +135,7 @@ cd backend
 
 ---
 
-## 🗄️ Database Schema & ER Diagram
+##  Database Schema & ER Diagram
 
 ```
 +------------------------------------+          +--------------------------------------------+
